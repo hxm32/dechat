@@ -47,7 +47,10 @@ library, no installs needed.
 
 ## Running
 
-Run this command in your terminal: ```https://raw.githubusercontent.com/hxm32/dechat/refs/heads/main/install.sh | sh```
+Run this command in your terminal:
+```
+curl https://raw.githubusercontent.com/hxm32/dechat/refs/heads/main/install.sh | sh
+```
 
 The terminal prints the link and opens it in your browser:
 
