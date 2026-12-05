@@ -47,26 +47,7 @@ library, no installs needed.
 
 ## Running
 
-Clone the repository (or download it as a ZIP from
-<https://github.com/hxm32/dechat> and unzip it):
-
-```bash
-git clone https://github.com/hxm32/dechat.git
-cd dechat
-```
-
-Then run the package from that folder, the one that contains the inner
-`dechat/` directory:
-
-```bash
-python3 -m dechat
-```
-
-On Windows, use `python -m dechat` (or `py -m dechat`).
-
-If you get `No module named dechat`, you are in the wrong folder. Run
-`ls` (or `dir` on Windows) and check that you can see a `dechat` directory,
-then `cd` up until you can.
+Run this command in your terminal: ```https://raw.githubusercontent.com/hxm32/dechat/refs/heads/main/install.sh | sh```
 
 The terminal prints the link and opens it in your browser:
 
