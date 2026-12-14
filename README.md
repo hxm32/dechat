@@ -171,5 +171,5 @@ dechat/
 - Protocol version: `2.1` (see [`Protocol.md`](Protocol.md))
 
 Peers running a different protocol version than each other are not
-guaranteed to be compatible, and dechat will refuse to start networking if
+compatible, and dechat will refuse to start networking if
 it detects a protocol mismatch against its update-check endpoint.
